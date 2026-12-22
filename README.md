@@ -62,3 +62,4 @@ Set pre-delay to roughly 20 ms before you audition anything, on every source. It
 Arturia and Rev Intensity are trademarks of Arturia. This page is an independent write-up for Windows users and is not affiliated with or endorsed by the vendor. Plugin behavior can differ between versions.
 
 <!-- m:dd5b96d545 -->
+
